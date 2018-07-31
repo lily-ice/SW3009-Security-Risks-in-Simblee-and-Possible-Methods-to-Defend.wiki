@@ -14,6 +14,7 @@ In this investigation, we proposed to find out whether the communication is scan
 # **Investigations**
 ## **Attacking the DFU Process**
 Before the connection with a particular device is established, all the peripherals can scan its signal and have the capability of initialize the connection(Figure2).![](https://image.ibb.co/bBx25e/20180729200609.png)
+
 If the Simblee is turned into OTA programmable mode by sending the request(press the button), it will broadcast with a new name called “dfu targ”, which indicates its availability for the connection of the DFU controller.
 Presumably, the 15s broadcasting period is publicly recognizable and connectable, which indicates the scenario might exist in which the user sends a upload command but another user uploads the program. 
 The result of our simulation reveals the flaw of the OTA_Bootloader library, which is the uploading process is transparent and publicly noticeable, indicating that loss might occur if the hacker executes the uploading process ahead of the user.
