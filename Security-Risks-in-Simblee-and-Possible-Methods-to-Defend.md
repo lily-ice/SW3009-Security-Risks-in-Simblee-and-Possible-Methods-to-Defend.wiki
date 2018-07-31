@@ -24,3 +24,5 @@ By adding the Challenge-Response protocol, we manage to refuse the malicious use
 
 # **Discussion**
 The prime objective of this project was to investigate whether the possibility exists that the process of communication between Simblee and other devices through BLE wireless technology hade any flaws or vulnerabilities, and if so we wanted to figure out a possible way to defend and protect the communication.
+
+More information in our paper.[Paper](https://pan.baidu.com/s/1lJ859oqXAOXfr-Aicv13gg)
